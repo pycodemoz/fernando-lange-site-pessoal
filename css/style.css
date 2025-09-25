@@ -7,8 +7,28 @@
     body {
       background-color:whitesmoke;
       color: rgba(43, 42, 42, 0.826);
+      text-align: justify;
     }
 
     img {
       border-radius:50%;
     }
+
+    table, tr, td, caption {
+      font-family: Roboto;
+      border: 1px solid;
+      border-collapse: collapse;
+      padding: 0.2rem;
+    }
+
+    table > caption {
+      background-color: gray;
+    }
+    
+    table > thead {
+        background-color: gray;
+        text-align: center; 
+        font-size: normal;
+        font: bold;
+    }
+    
