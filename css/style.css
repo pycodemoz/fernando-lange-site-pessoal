@@ -1,0 +1,14 @@
+@charset "UTF-8";
+
+    html {
+      font-family: Roboto;
+    }
+
+    body {
+      background-color:whitesmoke;
+      color: rgba(43, 42, 42, 0.826);
+    }
+
+    img {
+      border-radius:50%;
+    }
